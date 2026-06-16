@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Captura de Leads</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <section class="hero">
+
+        <div class="container">
+
+            <h1>Receba um Guia Gratuito</h1>
+
+            <p>
+                Aprenda as melhores estratégias para aumentar seus resultados.
+            </p>
+
+            <form id="leadForm"
+                  action="https://formspree.io/f/xkoaeyja" method="POST">
+
+                <input
+                    type="text"
+                    name="nome"
+                    placeholder="Seu nome"
+                    required>
+
+                <input
+                    type="email"
+                    name="email"
+                    placeholder="Seu email"
+                    required>
+
+                <button type="submit">
+                    Quero Receber
+                </button>
+
+            </form>
+
+            <p id="mensagem"></p>
+
+        </div>
+
+    </section>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
